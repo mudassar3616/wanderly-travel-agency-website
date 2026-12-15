@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wanderly Travel — Practice Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#">✈ Wanderly<span>Travel</span></a>
+  <nav><a href="#destinations">Destinations</a><a href="#calculator">Trip Calculator</a><a href="#faq">FAQ</a><a href="#book" class="btn small">Plan a Trip</a></nav>
+</header>
+
+<section class="hero">
+  <p class="tag">Practice website · Sample data only</p>
+  <h1>Plan your next trip in minutes, not days.</h1>
+  <p>Browse sample tour packages, estimate your budget instantly, and send a booking request — all from one simple page.</p>
+  <a class="btn" href="#destinations">Explore destinations</a>
+</section>
+
+<section id="destinations" class="section">
+  <h2>Sample destinations</h2>
+  <div class="filters">
+    <input id="search" type="search" placeholder="Search a place… e.g. Hunza" aria-label="Search destinations">
+    <select id="typeFilter" aria-label="Filter by type">
+      <option value="all">All types</option><option value="mountain">Mountain</option>
+      <option value="beach">Beach</option><option value="city">City</option><option value="desert">Desert</option>
+    </select>
+    <select id="sort" aria-label="Sort packages">
+      <option value="popular">Most popular</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option>
+    </select>
+  </div>
+  <div id="cards" class="grid"></div>
+  <p id="empty" class="empty" hidden>No sample packages match your search. Try another place or type.</p>
+</section>
+
+<section id="calculator" class="section alt">
+  <h2>Trip cost calculator</h2>
+  <p class="sub">Sample prices per person, per day. Hotel and transport included in this demo estimate.</p>
+  <form id="calcForm" class="card-form">
+    <label>Destination type
+      <select id="calcType"><option value="18000">Mountain — PKR 18,000/day</option><option value="22000">Beach — PKR 22,000/day</option><option value="15000">City — PKR 15,000/day</option><option value="12000">Desert — PKR 12,000/day</option></select>
+    </label>
+    <label>Days <input id="days" type="number" min="1" max="30" value="4"></label>
+    <label>Travellers <input id="people" type="number" min="1" max="20" value="2"></label>
+    <label class="check"><input id="guide" type="checkbox"> Add private guide (+PKR 5,000/day)</label>
+    <button class="btn" type="submit">Calculate estimate</button>
+    <p id="calcResult" class="result" aria-live="polite"></p>
+  </form>
+</section>
+
+<section id="book" class="section">
+  <h2>Request a booking</h2>
+  <form id="bookForm" class="card-form" novalidate>
+    <label>Your name <input id="name" type="text" placeholder="e.g. Ali Khan"></label>
+    <label>Email <input id="email" type="email" placeholder="you@example.com"></label>
+    <label>Destination <input id="destination" type="text" placeholder="Where do you want to go?"></label>
+    <label>Travel date <input id="date" type="date"></label>
+    <button class="btn" type="submit">Send request</button>
+    <p id="bookMsg" class="result" aria-live="polite"></p>
+  </form>
+</section>
+
+<section id="faq" class="section alt">
+  <h2>Common questions</h2>
+  <div class="faq"><button>Is this a real travel agency?</button><div>No. Wanderly Travel is a practice website built for learning. All packages, prices and names are sample data.</div></div>
+  <div class="faq"><button>What does the calculator include?</button><div>The demo estimate covers a sample hotel and transport cost per person per day, plus an optional guide.</div></div>
+  <div class="faq"><button>Can I customise a package?</button><div>In a real agency version, yes — dates, hotels and activities could be adjusted before booking.</div></div>
+</section>
+
+<footer>Wanderly Travel · Practice project by Mudassar Hussain · Sample data only, not a real business.</footer>
+<script src="script.js"></script>
+</body>
+</html>
